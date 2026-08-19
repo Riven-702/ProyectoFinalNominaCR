@@ -1,0 +1,3 @@
+data/usuarios.txt=2
+data/empleados.txt=3
+data/detalles_nomina.txt=3

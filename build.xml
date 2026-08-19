@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Proyecto Java estandar de NetBeans (tipo j2seproject).
+     NO edite manualmente las secciones generadas: NetBeans regenera
+     nbproject/build-impl.xml automaticamente la primera vez que abre
+     o construye el proyecto. -->
+<project name="ProyectoFinalNomina" default="default" basedir=".">
+    <description>Sistema de Calculo de Nomina - Costa Rica</description>
+    <import file="nbproject/build-impl.xml"/>
+</project>

@@ -1,0 +1,3 @@
+Esta carpeta se llena automáticamente al ejecutar el programa (Presentacion.Main
+o Pruebas.PruebaConsola): aquí se crean empleados.txt, usuarios.txt,
+detalles_nomina.txt e id_control.txt. Está vacía a propósito en la entrega.

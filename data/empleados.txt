@@ -1,0 +1,2 @@
+1,101520652,Rafael,Calvo Cruz,dunwichbarry@gmail.com,programador,470000.0,0.0,true
+2,101010101,Adbul,Hassam Mossir,dunwichbarry@gmail.com,seguridad,425000.0,0.0,true

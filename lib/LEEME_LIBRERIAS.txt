@@ -1,0 +1,8 @@
+DEPENDENCIAS INCLUIDAS
+
+- itext-2.1.7.jar: librería iText incluida localmente. El generador usa el paquete com.lowagie.text de esta versión.
+- javax.mail-1.6.5.jar: JavaMail compatible con javax.mail.*.
+- activation.jar: Java Activation.
+
+Las dependencias están referenciadas en nbproject/project.properties.
+No es necesario agregarlas manualmente en NetBeans si el proyecto se abre desde esta carpeta.

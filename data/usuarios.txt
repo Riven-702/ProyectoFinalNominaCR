@@ -1,0 +1,1 @@
+1,000000000,Admin,Sistema,admin@empresa.cr,admin,admin123,ADMIN

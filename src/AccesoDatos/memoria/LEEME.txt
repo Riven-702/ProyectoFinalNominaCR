@@ -1,0 +1,21 @@
+Paquete reservado: AccesoDatos.memoria
+=======================================
+
+En la arquitectura de referencia (Semana11_Arquitectura) esta carpeta existe
+vacía, junto a AccesoDatos.archivo. La idea es que aquí se pueda agregar en
+el futuro una implementación de AccesoDatos.contratos.IRepositorio<T> que
+guarde los datos en memoria (por ejemplo, un HashMap) en vez de en archivos
+de texto -útil para pruebas unitarias rápidas sin tocar disco-, sin que el
+resto del sistema (Logica, Presentacion) tenga que cambiar ni una línea,
+porque ambos dependen únicamente de la interfaz IRepositorio<T>, no de
+AccesoDatos.archivo directamente.
+
+Ejemplo de cómo se vería (no implementado en esta entrega):
+
+    package AccesoDatos.memoria;
+
+    public class EmpleadoRepositorioMemoria implements IRepositorio<Empleado> {
+        private final Map<Integer, Empleado> datos = new HashMap<>();
+        // ... crear, cargarPorId, actualizar, eliminarPorId, listar
+        // usando el mapa en vez de un archivo de texto.
+    }
